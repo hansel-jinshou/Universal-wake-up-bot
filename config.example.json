@@ -1,0 +1,17 @@
+{
+  "poll_seconds": 30,
+  "start_cooldown_seconds": 180,
+  "discord_webhook_url": "PASTE_DISCORD_WEBHOOK_URL_HERE",
+  "servers": [
+    {
+      "name": "My Bedrock Server",
+      "game": "bedrock",
+      "provider": "pterodactyl",
+      "panel_url": "https://panel.example.com",
+      "server_id": "YOUR_SERVER_ID",
+      "api_key": "YOUR_CLIENT_API_KEY",
+      "auto_wake": true,
+      "notifications": true
+    }
+  ]
+}
